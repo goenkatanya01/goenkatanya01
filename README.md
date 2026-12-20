@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Tanya Goenka
 
-<!--
-**goenkatanya01/goenkatanya01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a second-year Computer Science undergraduate at
+Constructor University in Bremen, Germany.
 
-Here are some ideas to get you started:
+## Currently learning
+- Programming in C and C++
+- Python programming
+- Data structures and algorithms
+- Version control with Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Interests
+- Software engineering
+- Problem-solving
+- Technology and business
+
+## Projects
+I'll document my completed software projects here.
+
+## Connect
+LinkedIn: https://www.linkedin.com/in/tanya-goenka-/
